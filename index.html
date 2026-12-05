@@ -3,269 +3,49 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Divyashree Educational Trust (R) — Degree College, Ballari</title>
-<meta name="description" content="Divyashree Educational Trust (R), Ballari — degree college offering MCA, MBA, BBA, B.Com and PU courses in Science and Commerce.">
-<link rel="stylesheet" href="style.css">
+<title>Divyashree Educational Trust (R)</title>
+<meta name="description" content="Divyashree Educational Trust (R) — official website coming soon.">
+<style>
+  :root{
+    --accent:#17579e; --accent-dark:#0f3d70; --accent-deep:#0a2a4f; --gold:#c9a227;
+    --ink:#12233a; --muted:#5a6b80; --bg:#f4f7fb;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+  header{background:linear-gradient(135deg,var(--accent-deep),var(--accent-dark) 55%,var(--accent));color:#fff;padding:18px 24px;display:flex;align-items:center;gap:14px;box-shadow:0 4px 18px rgba(10,42,79,.25)}
+  .logo{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffe9a8,var(--gold) 60%,#a8821c);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:var(--accent-deep);border:2px solid rgba(255,255,255,.85);flex:none}
+  header h1{font-size:clamp(18px,3.4vw,26px);letter-spacing:.4px}
+  header p{font-size:12.5px;opacity:.85;letter-spacing:1.6px;text-transform:uppercase}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:40px 20px}
+  .card{background:#fff;max-width:640px;width:100%;border-radius:22px;box-shadow:0 18px 45px rgba(15,61,112,.14);padding:44px 38px;text-align:center;border-top:5px solid var(--gold)}
+  .badge{display:inline-block;background:#eaf2fb;color:var(--accent-dark);font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:20px}
+  .card h2{font-size:clamp(26px,5vw,38px);color:var(--accent-dark);line-height:1.2;margin-bottom:14px}
+  .card h2 span{color:var(--gold)}
+  .card p{color:var(--muted);font-size:16px;line-height:1.65;margin-bottom:10px}
+  .rule{width:74px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--gold));margin:22px auto}
+  .domain{font-weight:700;color:var(--accent);font-size:17px;word-break:break-all}
+  footer{background:var(--accent-deep);color:#cfe0f2;text-align:center;padding:16px;font-size:13px}
+  footer b{color:#fff}
+</style>
 </head>
 <body>
-
-<div class="topstrip">
-  <div class="wrap">
-    <span>Divyashree Educational Trust (R) &middot; Ballari, Karnataka</span>
-    <span class="t-right">Admissions open — MCA &middot; MBA &middot; BBA &middot; B.Com &middot; PU</span>
-  </div>
-</div>
-
-<header class="site-header">
-  <div class="wrap header-in">
-    <a class="brand" href="index.html" aria-label="Divyashree Educational Trust home">
-      <span class="logo-mark">D</span>
-      <span class="brand-text">
-        <h1>Divyashree Educational Trust (R)</h1>
-        <p>Degree College &middot; Ballari</p>
-      </span>
-    </a>
-    <span class="logo-note">(Official logo to be updated)</span>
-    <button class="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="index.html#about">About</a></li>
-        <li class="has-drop">
-          <button class="drop-toggle" aria-expanded="false" aria-haspopup="true">Courses <span class="caret">&#9662;</span></button>
-          <ul class="dropdown">
-            <li><a href="mca.html">MCA<small>Master of Computer Applications</small></a></li>
-            <li><a href="mba.html">MBA<small>Master of Business Administration</small></a></li>
-            <li><a href="business.html">Business Degrees<small>BBA &amp; B.Com</small></a></li>
-            <li><a href="puc.html">PU College<small>Science &amp; Commerce</small></a></li>
-          </ul>
-        </li>
-        <li><a href="index.html#leadership">Leadership</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<!-- ================= HERO ================= -->
-<div class="hero">
-  <div class="wrap">
-    <span class="kicker">Ballari &middot; Karnataka</span>
-    <h2>Learning that builds <em>character</em>,<br>careers that build <em>futures</em>.</h2>
-    <p>From Pre-University classrooms to postgraduate halls, our campus in Ballari helps students grow step by step — with committed teachers, honest values and courses that lead to real opportunities.</p>
-    <div class="hero-cta">
-      <a class="btn btn-gold" href="index.html#courses">Explore Courses</a>
-      <a class="btn btn-outline" href="index.html#leadership">Meet Our Leadership</a>
+  <header>
+    <div class="logo">D</div>
+    <div>
+      <h1>Divyashree Educational Trust (R)</h1>
+      <p>Education &middot; Knowledge &middot; Future</p>
     </div>
-  </div>
-</div>
-
-<!-- ================= ABOUT ================= -->
-<section id="about">
-  <div class="wrap">
-    <div class="about-grid">
-      <div class="reveal">
-        <h2>About the Trust &amp; College</h2>
-        <p>Divyashree Educational Trust (R) was founded with a simple conviction — that quality higher education should be within reach of every family in and around Ballari, not only those who can travel to distant cities. The Trust runs a degree college and a PU college under one roof of values: discipline, curiosity and service.</p>
-        <p>Our undergraduate and postgraduate programmes blend strong academics with practical exposure — seminars, projects, internships and mentoring — so that a student who joins us after SSLC can walk out, years later, with a master's degree and the confidence to use it.</p>
-        <ul class="check-list">
-          <li>One campus pathway from PUC to postgraduate study</li>
-          <li>Experienced faculty who mentor beyond the classroom</li>
-          <li>Focus on placements, skills and spoken confidence</li>
-          <li>Scholarship guidance for deserving and meritorious students</li>
-        </ul>
-      </div>
-      <div class="stat-row reveal">
-        <div class="stat"><div class="num">5+</div><div class="lbl">Programmes offered</div></div>
-        <div class="stat"><div class="num">2</div><div class="lbl">Colleges — Degree &amp; PU</div></div>
-        <div class="stat"><div class="num">4</div><div class="lbl">MBA specialisations</div></div>
-        <div class="stat"><div class="num">1</div><div class="lbl">Goal — every student's success</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= LEADERSHIP ================= -->
-<section id="leadership" class="section-alt">
-  <div class="wrap">
-    <div class="sec-head reveal">
+  </header>
+  <main>
+    <div class="card">
+      <div class="badge">Official Website</div>
+      <h2>Our Website is <span>Coming Soon</span></h2>
+      <p>Welcome to the official website of <b>Divyashree Educational Trust (R)</b>. We are building this space to share information about our institution, admissions, academics and activities.</p>
       <div class="rule"></div>
-      <h2>Our Leadership</h2>
-      <p>The Trust is guided by educationists and well-wishers who believe an institution is built on people, not buildings.</p>
+      <p class="domain">divyashreeeducationaltrust.com</p>
+      <p>Please visit again shortly — the full website will be live here soon.</p>
     </div>
-
-    <div class="lead-duo">
-      <article class="person featured reveal">
-        <div class="photo-frame"><span class="mono">CH</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <p class="p-name">Chairman's message will appear here</p>
-        <span class="p-role">Chairman</span>
-        <p class="p-sub">Founder &amp; guiding force of the Trust.</p>
-      </article>
-      <article class="person featured reveal">
-        <div class="photo-frame"><span class="mono">VC</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <p class="p-name">Vice-Chairman's message will appear here</p>
-        <span class="p-role">Vice-Chairman</span>
-        <p class="p-sub">Oversees academics and institutional growth.</p>
-      </article>
-    </div>
-
-    <h3 class="sub-head">Board of Trustees</h3>
-    <p class="sub-note">Members of Divyashree Educational Trust (R) — names and photos will be updated shortly.</p>
-    <div class="people-grid">
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">T</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Trustee</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">T</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Trustee</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">T</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Trustee</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">T</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Trustee</span>
-      </article>
-    </div>
-
-    <h3 class="sub-head">Our Faculty</h3>
-    <p class="sub-note">A dedicated teaching team across departments — profiles will be updated shortly.</p>
-    <div class="people-grid">
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">CS</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Computer Science</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">MG</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Management</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">CO</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Commerce</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">MA</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Mathematics</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">EN</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">English</span>
-      </article>
-      <article class="person reveal">
-        <div class="photo-frame"><span class="mono">KA</span><span class="ph-note">Photo to be updated</span></div>
-        <h3>Name to be updated</h3>
-        <span class="p-role">Kannada</span>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= COURSES ================= -->
-<section id="courses">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="rule"></div>
-      <h2>Courses We Offer</h2>
-      <p>Choose your path — technology, management, commerce or a strong PU foundation.</p>
-    </div>
-    <div class="course-grid">
-      <article class="course-card reveal">
-        <div class="c-tag">MCA</div>
-        <h3>Master of Computer Applications</h3>
-        <p>A two-year postgraduate programme in software development, databases, web technologies and emerging areas like cloud and data science.</p>
-        <div class="meta"><span>2 Years</span><span>Postgraduate</span></div>
-        <a class="more" href="mca.html">View course</a>
-      </article>
-      <article class="course-card reveal">
-        <div class="c-tag">MBA</div>
-        <h3>Master of Business Administration</h3>
-        <p>A two-year management programme with specialisations in Marketing, Finance, Human Resources and Business Analytics.</p>
-        <div class="meta"><span>2 Years</span><span>Postgraduate</span></div>
-        <a class="more" href="mba.html">View course</a>
-      </article>
-      <article class="course-card reveal">
-        <div class="c-tag">BBA / B.Com</div>
-        <h3>Business &amp; Commerce Degrees</h3>
-        <p>Three-year undergraduate degrees that build foundations in business, accounting, finance and entrepreneurship.</p>
-        <div class="meta"><span>3 Years</span><span>Undergraduate</span></div>
-        <a class="more" href="business.html">View course</a>
-      </article>
-      <article class="course-card reveal">
-        <div class="c-tag">PUC</div>
-        <h3>Pre-University Courses</h3>
-        <p>Two-year PU programmes in Science (PCMB / PCMC) and Commerce (CEBA / SEBA) — the bridge from school to degree study.</p>
-        <div class="meta"><span>2 Years</span><span>After SSLC</span></div>
-        <a class="more" href="puc.html">View course</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FACILITIES ================= -->
-<section class="section-alt">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="rule"></div>
-      <h2>Campus &amp; Facilities</h2>
-      <p>A calm, focused campus designed for study — and for the life around it.</p>
-    </div>
-    <div class="fac-grid">
-      <div class="fac reveal"><h3>Computer Laboratories</h3><p>Modern labs with up-to-date systems and internet access for programming, projects and research work.</p></div>
-      <div class="fac reveal"><h3>Library &amp; Reading Hall</h3><p>A growing collection of textbooks, reference books, journals and a quiet reading space open through the day.</p></div>
-      <div class="fac reveal"><h3>Smart Classrooms</h3><p>Spacious, well-lit classrooms with audio-visual support for presentations and interactive sessions.</p></div>
-      <div class="fac reveal"><h3>Seminars &amp; Guest Talks</h3><p>Regular talks by industry professionals, alumni and subject experts to connect theory with practice.</p></div>
-      <div class="fac reveal"><h3>Placement Support</h3><p>Training in aptitude, communication and interviews, with campus drives and internship guidance.</p></div>
-      <div class="fac reveal"><h3>Sports &amp; Culture</h3><p>Annual sports, cultural fests and community activities that build teamwork, confidence and leadership.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FOOTER ================= -->
-<footer id="contact">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <h3>Divyashree Educational Trust (R)</h3>
-        <p>Degree College &amp; PU College run by Divyashree Educational Trust (R), Ballari — committed to accessible, value-based higher education for the region.</p>
-      </div>
-      <div>
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="mca.html">MCA</a></li>
-          <li><a href="mba.html">MBA</a></li>
-          <li><a href="business.html">BBA &amp; B.Com</a></li>
-          <li><a href="puc.html">PU College</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li>Ballari, Karnataka — 583101</li>
-          <li>Phone: <span class="to-update">to be updated</span></li>
-          <li>Email: <span class="to-update">to be updated</span></li>
-          <li>Office hours: Mon–Sat, 9:30 AM – 5:00 PM</li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">&copy; <span id="year">2026</span> Divyashree Educational Trust (R). All rights reserved.</div>
-  </div>
-</footer>
-
-<button id="toTop" aria-label="Back to top">&#8593;</button>
-<script src="script.js"></script>
+  </main>
+  <footer>&copy; 2026 <b>Divyashree Educational Trust (R)</b>. All rights reserved.</footer>
 </body>
 </html>
