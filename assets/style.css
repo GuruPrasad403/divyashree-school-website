@@ -200,3 +200,14 @@ p{margin:0}
   html{scroll-behavior:auto}
   *{transition:none!important;animation:none!important}
 }
+
+/* ---- Demo watermark: "DEMO • Content Will Be Updated" ----
+   Fixed diagonal tiled overlay. Non-interactive (pointer-events:none),
+   above page content and the sticky header (z-index 100) but below the
+   lead modal (z-index 300), so the popup stays fully clean and clickable. */
+.demo-watermark{position:fixed;inset:0;z-index:150;pointer-events:none;overflow:hidden}
+.demo-watermark-inner{position:absolute;top:-60%;left:-60%;width:220%;height:220%;transform:rotate(-30deg);display:flex;flex-wrap:wrap;align-content:space-evenly;justify-content:space-evenly}
+.demo-watermark span{display:block;padding:34px 44px;font-family:Outfit,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:20px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;color:rgba(20,20,20,.10)}
+@media (max-width:620px){
+  .demo-watermark span{font-size:15px;padding:26px 32px}
+}

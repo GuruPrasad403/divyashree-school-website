@@ -95,3 +95,30 @@ function setLang(lang) {
   if (enBtn) enBtn.addEventListener('click', function () { setLang('en'); });
   if (knBtn) knBtn.addEventListener('click', function () { setLang('kn'); });
 })();
+
+/* Demo watermark: "DEMO • Content Will Be Updated" — fixed diagonal tiled
+   overlay injected on every page. Non-interactive (pointer-events:none in
+   CSS) and below the lead modal (z-index 300), so it never blocks a click. */
+(function () {
+  function addWatermark() {
+    if (document.querySelector('.demo-watermark')) return;
+    var wm = document.createElement('div');
+    wm.className = 'demo-watermark';
+    wm.setAttribute('aria-hidden', 'true');
+    var inner = document.createElement('div');
+    inner.className = 'demo-watermark-inner';
+    var i, s;
+    for (i = 0; i < 200; i++) {
+      s = document.createElement('span');
+      s.textContent = 'DEMO \u2022 Content Will Be Updated';
+      inner.appendChild(s);
+    }
+    wm.appendChild(inner);
+    document.body.appendChild(wm);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addWatermark);
+  } else {
+    addWatermark();
+  }
+})();
